@@ -2,12 +2,42 @@
 body,
 html {
   margin: 0;
-  height: 100%;
+  min-height: 100%;
 }
 body {
+  position: relative;
+  min-height: 100vh;
+  background-color: #e5ded3;
   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url(./assets/money.png);
+  background-position: center center;
+  background-repeat: no-repeat;
   background-size: cover;
+  background-attachment: fixed;
+}
+
+@media (max-width: 899px) {
+  body {
+    background: transparent;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(80vw, 390px);
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    background: url(./assets/money.png) center / contain no-repeat;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
+  }
 }
 
 code {

@@ -1,5 +1,7 @@
 .App {
   padding: 30px 0px;
+  box-sizing: border-box;
+  min-height: 100vh;
 }
 .mobile {
   display: none;
@@ -11,5 +13,9 @@
   }
   .mobile {
     display: block;
+  }
+
+  .App :global(.MuiCard-root) {
+    background-color: transparent !important;
   }
 }

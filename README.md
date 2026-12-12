@@ -23,3 +23,6 @@ In the project directory, you can run:
 
 Runs the app in the development mode.\
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+Issue: The Background Image doesn't settle in center when the site is opened in mobile mode.
+Solution: The issue is solved and add some style features while in mobile mode.

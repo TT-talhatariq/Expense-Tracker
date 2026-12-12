@@ -2,6 +2,53 @@
   max-height: 150px;
   overflow: auto;
 }
+
+.list :global(.MuiListItem-root) {
+  margin-bottom: 8px;
+  border: 1px solid #1976d2;
+  border-radius: 4px;
+  background-color: transparent;
+  box-sizing: border-box;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.list :global(.MuiListItem-root:hover) {
+  background-color: #1565c0;
+  border-color: #1565c0;
+}
+
+.list :global(.MuiListItemText-primary),
+.list :global(.MuiListItemText-secondary) {
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.list :global(.MuiListItem-root:hover .MuiListItemText-primary),
+.list :global(.MuiListItem-root:hover .MuiListItemText-secondary) {
+  color: #ffffff;
+}
+
+.list :global(.MuiIconButton-root) {
+  color: #1976d2;
+  border: 1px solid #1976d2;
+  margin-left: 6px;
+  transition: color 150ms ease, background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.list :global(.MuiListItem-root:hover .MuiIconButton-root) {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.list :global(.MuiIconButton-root:hover),
+.list :global(.MuiIconButton-root:focus-visible),
+.list :global(.MuiIconButton-root:active) {
+  color: #ffffff;
+  background-color: #1565c0;
+  border-color: #ffffff;
+}
+
 .expense {
   background-color: rgba(255, 0, 0, 0.6) !important;
 }
