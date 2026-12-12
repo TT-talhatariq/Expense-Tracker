@@ -177,6 +177,16 @@ const Form = ({ isEdit, editID, setIsEdit }) => {
           color='primary'
           alignItems='center'
           fullWidth
+          sx={{
+            color: '#1976d2',
+            borderColor: '#1976d2',
+            fontWeight: 600,
+            '&:hover': {
+              color: '#ffffff',
+              backgroundColor: '#1565c0',
+              borderColor: '#1565c0',
+            },
+          }}
           onClick={isEdit ? editTransaction : addTransaction}
         >
           Create
